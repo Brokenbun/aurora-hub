@@ -175,6 +175,10 @@ npm ci
 npm run check
 ```
 
+## AI 辅助
+
+本项目的架构设计、Electron/ConPTY 实现、界面样式、文档编写与问题排查，大量运用了 **DeepSeek 系列 AI 模型**（包括 DeepSeek Harness 中的编码代理）辅助完成。AI 生成的代码和文档均经过实际运行、测试与人工审查；仍可能存在遗漏或错误，使用前请自行评估。
+
 ## 许可证
 
 [MIT](LICENSE)
