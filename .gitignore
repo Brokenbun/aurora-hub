@@ -1,0 +1,50 @@
+# dependencies
+node_modules/
+.pnpm-store/
+.npm-cache/
+
+# generated build output
+release/
+dist/
+runtime/
+out/
+build/
+*.asar
+
+# do not commit packaged binaries or shortcuts
+*.exe
+*.dll
+*.pak
+*.bin
+*.dat
+*.lnk
+
+# local portable data / sessions / logs
+data/
+*.log
+logs/
+
+# local test artifacts
+artifacts/
+coverage/
+
+# environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# caches and temporary files
+*.tmp
+*.temp
+*.bak
+.cache/

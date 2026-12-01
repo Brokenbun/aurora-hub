@@ -1,0 +1,35 @@
+{
+  "name": "aurora-hub",
+  "productName": "星枢 Aurora Hub",
+  "version": "1.0.0",
+  "description": "A local desktop control center for GsCore and NoneBot with real ConPTY terminals and an embedded GsCore Web console.",
+  "main": "main/main.js",
+  "license": "MIT",
+  "author": "Aurora Hub contributors",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "keywords": [
+    "electron",
+    "gsuid-core",
+    "nonebot",
+    "conpty",
+    "windows",
+    "desktop"
+  ],
+  "scripts": {
+    "start": "electron .",
+    "start:no-sandbox": "electron . --no-sandbox",
+    "check": "node scripts/check.js",
+    "build:portable": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-portable.ps1"
+  },
+  "dependencies": {
+    "@homebridge/node-pty-prebuilt-multiarch": "^0.15.0",
+    "@xterm/addon-fit": "^0.10.0",
+    "@xterm/xterm": "^5.5.0"
+  },
+  "devDependencies": {
+    "electron": "44.7.0"
+  }
+}
